@@ -1,0 +1,1 @@
+delete from `1024nj`.`post` where title like 'test%'
